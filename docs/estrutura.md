@@ -1,3 +1,4 @@
+```
 rivalsnexus/
 ├── characters/
 │   ├── PersonagemA/
@@ -18,3 +19,4 @@ rivalsnexus/
 ├── .gitignore
 ├── README.md
 └── LICENSE / CREDITS.md
+```
