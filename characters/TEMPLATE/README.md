@@ -1,39 +1,43 @@
-## Grounded Neutrals
+# Template
 
-Jab:
+Modelo base para criação de personagens. Não representa um personagem jogável e serve como ponto de partida para novos movesets.
 
-Forward Tilt:
+## Prefixo de variáveis
 
-Up Tilt:
+`ptA_`
 
-Down Tilt:
+## Moveset
 
-## Aerial Neutrals
+| Golpe         | Startup | Ativo | Endlag | Dano | Notas     |
+| ------------- | ------- | ----- | ------ | ---- | --------- |
+| Jab           | -       | -     | -      | -    | A definir |
+| Forward Tilt  | -       | -     | -      | -    | A definir |
+| Up Tilt       | -       | -     | -      | -    | A definir |
+| Down Tilt     | -       | -     | -      | -    | A definir |
+| Forward Smash | -       | -     | -      | -    | A definir |
+| Up Smash      | -       | -     | -      | -    | A definir |
+| Down Smash    | -       | -     | -      | -    | A definir |
+| Neutral Air   | -       | -     | -      | -    | A definir |
+| Forward Air   | -       | -     | -      | -    | A definir |
+| Back Air      | -       | -     | -      | -    | A definir |
+| Up Air        | -       | -     | -      | -    | A definir |
+| Down Air      | -       | -     | -      | -    | A definir |
+| Neutral B     | -       | -     | -      | -    | A definir |
+| Forward B     | -       | -     | -      | -    | A definir |
+| Up B          | -       | -     | -      | -    | A definir |
+| Down B        | -       | -     | -      | -    | A definir |
 
-Neutral Air:
+## Mecânicas especiais
 
-Forward Air:
+A definir. Documente aqui cargas, marcas, estados e outras mecânicas próprias do personagem.
 
-Up Air:
+## Status
 
-Down Air:
+- [ ] Jab e tilts
+- [ ] Smashs
+- [ ] Aéreos
+- [ ] Especiais
 
-Back Air:
+## Créditos
 
-## Smash Attacks
-
-Forward Smash:
-
-Up Smash:
-
-Down Smash:
-
-## Special Moves
-
-Side B:
-
-Down B:
-
-Up B:
-
-Neutral B:
+Arte, código e sons específicos deste personagem a definir.

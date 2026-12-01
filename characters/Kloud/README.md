@@ -1,41 +1,46 @@
-## Grounded Neutrals
+# Kloud
 
-> Os tilts, em sua maioria, são feitos com a machete.
+Personagem zoner que combina ataques elétricos, controle de distância e golpes feitos principalmente com uma machete.
 
-Jab:
+## Prefixo de variáveis
 
-Forward Tilt:
+`kl_`
 
-Up Tilt:
+## Moveset
 
-Down Tilt:
+| Golpe         | Startup | Ativo | Endlag | Dano | Notas                                                                                  |
+| ------------- | ------- | ----- | ------ | ---- | -------------------------------------------------------------------------------------- |
+| Jab           | -       | -     | -      | -    | A implementar                                                                          |
+| Forward Tilt  | -       | -     | -      | -    | Majoritariamente feito com a machete                                                   |
+| Up Tilt       | -       | -     | -      | -    | Majoritariamente feito com a machete                                                   |
+| Down Tilt     | -       | -     | -      | -    | Majoritariamente feito com a machete                                                   |
+| Forward Smash | -       | -     | -      | -    | Semelhante ao da Zelda, amarelo e com aproximadamente 3 acertos                        |
+| Up Smash      | -       | -     | -      | -    | Semelhante ao do Mewtwo, amarelo e com aproximadamente 2 acertos                       |
+| Down Smash    | -       | -     | -      | -    | Coloca a mão no chão e cria uma pequena eletrocussão dos dois lados                    |
+| Neutral Air   | -       | -     | -      | -    | A implementar                                                                          |
+| Forward Air   | -       | -     | -      | -    | A implementar                                                                          |
+| Back Air      | -       | -     | -      | -    | A implementar                                                                          |
+| Up Air        | -       | -     | -      | -    | A implementar                                                                          |
+| Down Air      | -       | -     | -      | -    | A implementar                                                                          |
+| Neutral B     | -       | -     | -      | -    | Acelera os batimentos cardíacos em troca de dano recebido para aumentar o dano causado |
+| Forward B     | -       | -     | -      | -    | Dispara uma eletrocussão reta com dano considerável                                    |
+| Up B          | -       | -     | -      | -    | Dash vertical que pode ser carregado para percorrer uma distância maior                |
+| Down B        | -       | -     | -      | -    | Counter com o cachecol; causa dano equivalente ao dano do ataque inimigo               |
 
-## Aerial Neutrals
+## Mecânicas especiais
 
-Neutral Air:
+- **Eletrocussões:** ataques amarelos e elétricos usados em golpes como os smash attacks e o Forward B.
+- **Carga no Up B:** a distância do dash vertical aumenta conforme o tempo de carga.
+- **Aceleração cardíaca:** o Neutral B sacrifica vida em troca de maior dano causado.
+- **Counter do cachecol:** o Down B revida um ataque recebido com dano equivalente ao dano do oponente.
 
-Forward Air:
+## Status
 
-Up Air:
+- [ ] Jab e tilts
+- [ ] Smashs
+- [ ] Aéreos
+- [ ] Especiais
 
-Down Air:
+## Créditos
 
-Back Air:
-
-## Smash Attacks
-
-Forward Smash: Que nem o da Zelda, mas amarelo (uns 3 multihit).
-
-Up Smash: Que nem o do Mewtwo, mas amarelo (uns 2 multihit).
-
-Down Smash: Bota a mão no chão e faz uma eletrocussão pequena dos dois lados.
-
-## Special Moves
-
-Side B: Eletrocussão (raio reto que dá um dano considerável).
-
-Down B: Counter com o cachecol (dano equivalente ao dano do inimigo).
-
-Up B: Velocidade mortal (dash pra cima que pode carregar pra ir mais longe).
-
-Neutral B: Acelerar batimentos cardíacos em troca de tomar dano e dar mais dano.
+Arte, código e sons específicos deste personagem a definir.
