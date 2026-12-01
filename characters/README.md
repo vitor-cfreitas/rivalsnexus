@@ -1,6 +1,5 @@
 PERSONAGENS INICIAIS PARA BASE DE DESENVOLVIMENTO:
 
-
 Zoner: Kloud
 
 Enchanter: Pinot
