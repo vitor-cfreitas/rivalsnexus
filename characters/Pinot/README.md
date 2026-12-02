@@ -1,10 +1,10 @@
-# Template
+# Pinot
 
-Modelo base para criação de personagens. Não representa um personagem jogável e serve como ponto de partida para novos movesets.
+Personagem criativo, que obtém uma medida de matéria-prima ao acertar inimigos e pode utilizá-los para desenvolver novos ataques e melhorar os já existentes.
 
 ## Prefixo de variáveis
 
-`ptA_`
+`pin_`
 
 ## Moveset
 
@@ -25,11 +25,12 @@ Modelo base para criação de personagens. Não representa um personagem jogáve
 | Neutral B     | -       | -     | -      | -    | A definir |
 | Forward B     | -       | -     | -      | -    | A definir |
 | Up B          | -       | -     | -      | -    | A definir |
-| Down B        | -       | -     | -      | -    | A definir |
+| Down B        | -       | -     | -      | -    | Abre um seletor de três poções que podem ser feitas ao pegar X de matéria-prima. ARMA MÁGICA: Aumenta o dano de seus ataques por X segundos; FOGO: Poção arremessável que explode em uma grande área; FUMAÇA: Faz uma cortina de fumaça que dura X segundos e concede velocidade a Pinot enquanto causa dano de pouco em pouco ao inimigo. |
 
 ## Mecânicas especiais
 
-A definir. Documente aqui cargas, marcas, estados e outras mecânicas próprias do personagem.
+- **Matéria-prima:** Causar dano a inimigos concede matéria-prima com base no dano em porcentagem causado. É possível acumular até um máximo de 100 de matéria-prima.
+- **Fabricação:** Abre um pequeno menu que permite selecionar uma dentre três opções de poções que custam X de matéria-prima. A lista contém: ARMA MÁGICA: Aumenta o dano de seus ataques por X segundos; FOGO: Poção arremessável que explode em uma grande área; FUMAÇA: Faz uma cortina de fumaça que dura X segundos e concede velocidade a Pinot enquanto causa dano de pouco em pouco ao inimigo.
 
 ## Status
 
