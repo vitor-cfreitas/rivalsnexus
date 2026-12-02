@@ -1,10 +1,10 @@
-# Template
+# Fuuji
 
-Modelo base para criação de personagens. Não representa um personagem jogável e serve como ponto de partida para novos movesets.
+Personagem pesado que absorve dano e utiliza ataques poderosos para absorver e devolver dano.
 
 ## Prefixo de variáveis
 
-`ptA_`
+`fuu_`
 
 ## Moveset
 
@@ -25,7 +25,7 @@ Modelo base para criação de personagens. Não representa um personagem jogáve
 | Neutral B     | -       | -     | -      | -    | A definir |
 | Forward B     | -       | -     | -      | -    | A definir |
 | Up B          | -       | -     | -      | -    | A definir |
-| Down B        | -       | -     | -      | -    | A definir |
+| Down B        | -       | -     | -      | -    | Semelhante ao Incineroar. Utiliza um counter que não devolve dano de imediato, mas o absorve e devolve-o em porcentagem junto ao seu próximo ataque. |
 
 ## Mecânicas especiais
 
