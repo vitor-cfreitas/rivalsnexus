@@ -4,7 +4,7 @@ Modelo base para criação de personagens. Não representa um personagem jogáve
 
 ## Prefixo de variáveis
 
-`ptA_`
+`temp_`
 
 ## Moveset
 
