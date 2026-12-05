@@ -8,8 +8,6 @@ var window_end = floor(get_window_value(attack, window, AG_WINDOW_LENGTH) * ((ge
 
 
 if !hitstop switch attack{
-    case AT_JAB:
-        break;
     case AT_USPECIAL:
         can_move = false;
         can_fast_fall = false;
