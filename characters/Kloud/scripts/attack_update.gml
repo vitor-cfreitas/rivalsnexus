@@ -6,8 +6,44 @@ if (attack == AT_NSPECIAL || attack == AT_FSPECIAL || attack == AT_DSPECIAL || a
 }
 var window_end = floor(get_window_value(attack, window, AG_WINDOW_LENGTH) * ((get_window_value(attack, window, AG_WINDOW_HAS_WHIFFLAG) && !has_hit) ? 1.5 : 1));
 
+
 if !hitstop switch attack{
     case AT_JAB:
+        break;
+    case AT_USPECIAL:
+        can_move = false;
+        can_fast_fall = false;
+        if (window == 1 && window_timer == 1) {
+            uspecial_charge = 0;
+        }
+        if (window == 2) {
+            vsp = clamp(vsp, -0.5, 0.5);
+            hsp = clamp(hsp, -1, 1);
+            
+            if (special_down && uspecial_charge < 30) {
+                uspecial_charge++; 
+            } else {
+                window = 3;
+                window_timer = 0;
+            }
+        }
+        if (window == 3) {
+            var launch_power = 7 + (uspecial_charge / 30) * 7;
+            hsp = lengthdir_x(launch_power, joy_dir);
+            vsp = lengthdir_y(launch_power, joy_dir);
+
+            if (window_timer > 12) {
+            hsp *= 0.92;
+            vsp *= 0.92;
+            }
+        }
+        if (window == 4) {
+            if (free) {
+                set_state(PS_PRATFALL);
+            }
+        }
+        
+        break;
     break;
 }
 
