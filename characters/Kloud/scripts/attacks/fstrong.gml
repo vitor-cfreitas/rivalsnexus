@@ -1,22 +1,21 @@
-set_attack_value(AT_FSTRONG, AG_SPRITE, sprite_get("fstrong"));
-set_attack_value(AT_FSTRONG, AG_HURTBOX_SPRITE, sprite_get("fstrong_hurt"));
 
 
-var atk = AT_NAIR;
+
+var atk = AT_FSTRONG;
 var num = 1;
 
-set_attack_value(atk, AG_SPRITE, sprite_get("nair"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("nair_hurt"));
-set_attack_value(atk, AG_STRONG_CHARGE_WINDOW, 1);
+set_attack_value(atk, AG_SPRITE, sprite_get("fstrong"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("fstrong_hurt"));
+set_attack_value(atk, AG_STRONG_CHARGE_WINDOW, 2);
 
 //startup
-set_window_value(atk, num, AG_WINDOW_LENGTH, 1);
+set_window_value(atk, num, AG_WINDOW_LENGTH, 16);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1);
 set_window_value(atk, num, AG_WINDOW_SFX, asset_get(""));
 set_window_value(atk, num, AG_WINDOW_HAS_SFX, 1);
 set_window_value(atk, num, AG_WINDOW_SFX_FRAME, 0);
 
-//post start
+//blip
 num++;
 set_window_value(atk, num, AG_WINDOW_LENGTH, 1);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1);
@@ -24,53 +23,60 @@ set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 1);
 
 //active
 num++;
-set_window_value(atk, num, AG_WINDOW_LENGTH, 1);
+set_window_value(atk, num, AG_WINDOW_LENGTH, 10);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 1);
 
 //end
 num++;
-set_window_value(atk, num, AG_WINDOW_LENGTH, 1);
+set_window_value(atk, num, AG_WINDOW_LENGTH, 10);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 2);
 set_window_value(atk, num, AG_WINDOW_HAS_WHIFFLAG, 1);
 
 set_attack_value(atk, AG_NUM_WINDOWS, num);
 
-num = 1;
-set_hitbox_value(atk, num, HG_HITBOX_TYPE, 1);
-set_hitbox_value(atk, num, HG_HITBOX_GROUP, 0);
-set_hitbox_value(atk, num, HG_WINDOW, 3);
-set_hitbox_value(atk, num, HG_LIFETIME, 3);
-set_hitbox_value(atk, num, HG_HITBOX_X, 48);
-set_hitbox_value(atk, num, HG_HITBOX_Y, -28);
-set_hitbox_value(atk, num, HG_WIDTH, 56);
-set_hitbox_value(atk, num, HG_HEIGHT, 50);
-set_hitbox_value(atk, num, HG_PRIORITY, 5);
-set_hitbox_value(atk, num, HG_DAMAGE, 4);
-set_hitbox_value(atk, num, HG_ANGLE, 361);
-set_hitbox_value(atk, num, HG_BASE_KNOCKBACK, 5);
-set_hitbox_value(atk, num, HG_KNOCKBACK_SCALING, .5);
-set_hitbox_value(atk, num, HG_BASE_HITPAUSE, 6);
-set_hitbox_value(atk, num, HG_HITPAUSE_SCALING, .5);
-set_hitbox_value(atk, num, HG_HIT_SFX, asset_get(""));
 
-num++;
-set_hitbox_value(atk, num, HG_HITBOX_TYPE, 1);
-set_hitbox_value(atk, num, HG_HITBOX_GROUP, 0);
-set_hitbox_value(atk, num, HG_WINDOW, 3);
-set_hitbox_value(atk, num, HG_LIFETIME, 3);
-set_hitbox_value(atk, num, HG_HITBOX_X, 56);
-set_hitbox_value(atk, num, HG_HITBOX_Y, -36);
-set_hitbox_value(atk, num, HG_WIDTH, 64);
-set_hitbox_value(atk, num, HG_HEIGHT, 60);
-set_hitbox_value(atk, num, HG_PRIORITY, 7);
-set_hitbox_value(atk, num, HG_DAMAGE, 6);
-set_hitbox_value(atk, num, HG_ANGLE, 361);
-set_hitbox_value(atk, num, HG_BASE_KNOCKBACK, 5);
-set_hitbox_value(atk, num, HG_KNOCKBACK_SCALING, .5);
-set_hitbox_value(atk, num, HG_BASE_HITPAUSE, 6);
-set_hitbox_value(atk, num, HG_HITPAUSE_SCALING, .5);
-set_hitbox_value(atk, num, HG_HIT_SFX, asset_get(""));
 
-set_num_hitboxes(atk, num);
+
+// Loop to generate the 4 linking hits (Frames 1, 3, 5, 7 of Window 3)
+for (var i = 1; i <= 4; i++) {
+    set_hitbox_value(atk, i, HG_HITBOX_TYPE, 1);
+    set_hitbox_value(atk, i, HG_PRIORITY, 7);
+    set_hitbox_value(atk, i, HG_WINDOW, 3);
+    set_hitbox_value(atk, i, HG_WINDOW_CREATION_FRAME, (i - 1) * 2);
+    set_hitbox_value(atk, i, HG_LIFETIME, 2);
+    set_hitbox_value(atk, i, HG_HITBOX_X, 135 - 15*i); // Disjointed forward offset
+    set_hitbox_value(atk, i, HG_HITBOX_Y, -30);
+    set_hitbox_value(atk, i, HG_WIDTH, 45);
+    set_hitbox_value(atk, i, HG_HEIGHT, 45);
+    set_hitbox_value(atk, i, HG_DAMAGE, 1);
+    set_hitbox_value(atk, i, HG_ANGLE, 45);
+    set_hitbox_value(atk, i, HG_ANGLE_FLIPPER, 9);
+    set_hitbox_value(atk, i, HG_BASE_KNOCKBACK, 8);
+    set_hitbox_value(atk, i, HG_KNOCKBACK_SCALING, 0);
+    set_hitbox_value(atk, i, HG_BASE_HITPAUSE, 3);
+    set_hitbox_value(atk, i, HG_HITBOX_GROUP, i); // Unique group per hit
+
+    
+}
+
+// Hit 5: Final Launcher (Frame 9 of Window 3)
+set_hitbox_value(atk, 5, HG_HITBOX_TYPE, 1);
+set_hitbox_value(atk, i, HG_PRIORITY, 7);
+set_hitbox_value(atk, 5, HG_WINDOW, 3);
+set_hitbox_value(atk, 5, HG_WINDOW_CREATION_FRAME, 9);
+set_hitbox_value(atk, 5, HG_LIFETIME, 2);
+set_hitbox_value(atk, 5, HG_HITBOX_X, 60);
+set_hitbox_value(atk, 5, HG_HITBOX_Y, -30);
+set_hitbox_value(atk, 5, HG_WIDTH, 90); // Slightly larger final burst
+set_hitbox_value(atk, 5, HG_HEIGHT, 90);
+set_hitbox_value(atk, 5, HG_SHAPE, 0);
+set_hitbox_value(atk, 5, HG_DAMAGE, 11);
+set_hitbox_value(atk, 5, HG_ANGLE, 361);
+set_hitbox_value(atk, 5, HG_BASE_KNOCKBACK, 7);
+set_hitbox_value(atk, 5, HG_KNOCKBACK_SCALING, 1.05);
+set_hitbox_value(atk, 5, HG_BASE_HITPAUSE, 10);
+set_hitbox_value(atk, 5, HG_HITBOX_GROUP, 5);
+
+set_num_hitboxes(atk, 5);
