@@ -16,6 +16,9 @@ if !hitstop switch attack{
             countering = false;
             counter_triggered = false;
         }
+        if (window == 3) {
+            countering = false;
+        }
         break;        
     break;    
 }
