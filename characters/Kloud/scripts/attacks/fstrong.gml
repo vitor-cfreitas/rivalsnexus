@@ -40,19 +40,19 @@ set_attack_value(atk, AG_NUM_WINDOWS, num);
 
 
 // Loop to generate the 4 linking hits (Frames 1, 3, 5, 7 of Window 3)
-for (var i = 1; i <= 4; i++) {
+for (var i = 1; i <= 2; i++) {
     set_hitbox_value(atk, i, HG_HITBOX_TYPE, 1);
     set_hitbox_value(atk, i, HG_PRIORITY, 7);
     set_hitbox_value(atk, i, HG_WINDOW, 3);
     set_hitbox_value(atk, i, HG_WINDOW_CREATION_FRAME, (i - 1) * 2);
     set_hitbox_value(atk, i, HG_LIFETIME, 2);
-    set_hitbox_value(atk, i, HG_HITBOX_X, 135 - 15*i); // Disjointed forward offset
+    set_hitbox_value(atk, i, HG_HITBOX_X, 150 - 30*i); // Disjointed forward offset
     set_hitbox_value(atk, i, HG_HITBOX_Y, -30);
-    set_hitbox_value(atk, i, HG_WIDTH, 45);
-    set_hitbox_value(atk, i, HG_HEIGHT, 45);
+    set_hitbox_value(atk, i, HG_WIDTH, 90);
+    set_hitbox_value(atk, i, HG_HEIGHT, 90);
     set_hitbox_value(atk, i, HG_DAMAGE, 1);
     set_hitbox_value(atk, i, HG_ANGLE, 45);
-    set_hitbox_value(atk, i, HG_ANGLE_FLIPPER, 9);
+    set_hitbox_value(atk, i, HG_ANGLE_FLIPPER, 4);
     set_hitbox_value(atk, i, HG_BASE_KNOCKBACK, 8);
     set_hitbox_value(atk, i, HG_KNOCKBACK_SCALING, 0);
     set_hitbox_value(atk, i, HG_BASE_HITPAUSE, 3);
@@ -63,7 +63,7 @@ for (var i = 1; i <= 4; i++) {
 
 // Hit 5: Final Launcher (Frame 9 of Window 3)
 set_hitbox_value(atk, 5, HG_HITBOX_TYPE, 1);
-set_hitbox_value(atk, i, HG_PRIORITY, 7);
+set_hitbox_value(atk, 5, HG_PRIORITY, 7);
 set_hitbox_value(atk, 5, HG_WINDOW, 3);
 set_hitbox_value(atk, 5, HG_WINDOW_CREATION_FRAME, 9);
 set_hitbox_value(atk, 5, HG_LIFETIME, 2);
