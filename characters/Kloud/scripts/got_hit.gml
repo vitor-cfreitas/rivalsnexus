@@ -2,8 +2,8 @@ if (countering) {
         take_damage(player, -1, -enemy_hitboxID.damage);
         take_damage(hit_player, player, enemy_hitboxID.damage);
 
-        var attacker_x = get_instance_x(hit_player);
-        var attacker_y = get_instance_y(hit_player);
+        var attacker_x = get_instance_x(enemy_hitboxID.player_id);
+        var attacker_y = get_instance_y(enemy_hitboxID.player_id);
         spawn_hit_fx(attacker_x, attacker_y, 157);
         var hitbox_x = (attacker_x - x) * spr_dir;
         var hitbox_y = attacker_y - y;
