@@ -6,8 +6,19 @@ if (attack == AT_NSPECIAL || attack == AT_FSPECIAL || attack == AT_DSPECIAL || a
 }
 var window_end = floor(get_window_value(attack, window, AG_WINDOW_LENGTH) * ((get_window_value(attack, window, AG_WINDOW_HAS_WHIFFLAG) && !has_hit) ? 1.5 : 1));
 
-if !hitstop switch attack{        
+if !hitstop switch attack {      
+    case AT_NSPECIAL:
+        if (window == 2){
+            if(nspecial_active)
+                nspecial_active = false;
+            else
+                nspecial_active = true;
+        }  
     break;
+    }
+
+if (nspecial_active && window == 2 && window_timer == window_end && !hitstop && attack != AT_NSPECIAL){
+    take_damage(player, -1, 2);
 }
 
 #define set_window
