@@ -7,8 +7,21 @@ if (attack == AT_NSPECIAL || attack == AT_FSPECIAL || attack == AT_DSPECIAL || a
 var window_end = floor(get_window_value(attack, window, AG_WINDOW_LENGTH) * ((get_window_value(attack, window, AG_WINDOW_HAS_WHIFFLAG) && !has_hit) ? 1.5 : 1));
 
 if !hitstop switch attack{        
-    break;
+    case AT_DSPECIAL :
+        move_cooldown[attack] = 600;
+        if (window == 2 && window_timer == 1) {
+            countering = true;
+        }
+        if (counter_triggered) {
+            countering = false;
+            counter_triggered = false;
+        }
+        break;        
+    break;    
 }
+
+    
+
 
 #define set_window
 /// set_window(win, t = 0;)

@@ -134,10 +134,17 @@ set_victory_theme(sound_get("mus_victory")); // sounds\mus_victory.ogg - leave s
 // Setup variables
 alt_cur = get_player_color(player);
 init_shader_alts = alt_cur;
+
+//Custom Variables
+countering = false;
+counter_triggered = false;
+
 //button = get_synced_var(player) css button template
 /* colormapping template
 hit_shade = 8*!alt_cur;
 dust_shade = 8*!alt_cur;
+
+
 
 var dat = (string(!alt_cur)? "corr_": "")
 set_ui_element(UI_WIN_PORTRAIT, sprite_get(dat + "portrait"));
