@@ -7,7 +7,19 @@ if (attack == AT_NSPECIAL || attack == AT_FSPECIAL || attack == AT_DSPECIAL || a
 var window_end = floor(get_window_value(attack, window, AG_WINDOW_LENGTH) * ((get_window_value(attack, window, AG_WINDOW_HAS_WHIFFLAG) && !has_hit) ? 1.5 : 1));
 
 if !hitstop switch attack{
-    case AT_JAB:
+    case AT_NSPECIAL:
+        break;
+    case AT_FSPECIAL:
+        move_cooldown[AT_FSPECIAL] = 60;
+        if ((state == PS_ATTACK_AIR) && free)
+        {
+            can_move = false;
+            vsp = 0;
+            hsp = 0;
+            can_fast_fall = false;
+        }
+        break;
+        
     break;
 }
 
