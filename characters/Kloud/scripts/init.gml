@@ -137,6 +137,8 @@ init_shader_alts = alt_cur;
 
 // Custom Variables
 nspecial_active = false;
+// Custom Special Charge Variables
+uspecial_charge = 0;
 
 
 //button = get_synced_var(player) css button template
