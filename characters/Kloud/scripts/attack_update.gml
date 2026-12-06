@@ -17,7 +17,7 @@ if !hitstop switch attack {
     break;
     }
 
-if (nspecial_active && window == 2 && window_timer == window_end && !hitstop && attack != AT_NSPECIAL){
+if (nspecial_active && window == 2 && window_timer == window_end && !hitstop && attack != AT_NSPECIAL && attack != AT_USPECIAL){
     take_damage(player, -1, 2);
 }
 
