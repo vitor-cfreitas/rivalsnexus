@@ -24,7 +24,8 @@ if !hitstop switch attack{
                 nspecial_active = false;
             else
                 nspecial_active = true;
-        }  
+        }
+        break;
     case AT_USPECIAL:
         can_move = false;
         can_fast_fall = false;
@@ -58,7 +59,7 @@ if !hitstop switch attack{
             }
         }
         break;
-    case AT_DSPECIAL :
+    case AT_DSPECIAL:
         move_cooldown[attack] = 600;
         if (window == 2 && window_timer == 1) {
             countering = true;
@@ -71,12 +72,11 @@ if !hitstop switch attack{
             countering = false;
         }
         break;    
-    break;
-    }
+    break;}
 
 if (nspecial_active && window == 2 && window_timer == window_end && !hitstop && attack != AT_NSPECIAL){
     take_damage(player, -1, 2);
-
+}
     
 
 

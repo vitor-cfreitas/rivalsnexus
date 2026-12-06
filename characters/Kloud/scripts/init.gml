@@ -121,8 +121,8 @@ techroll_recovery_frames    = roll_forward_recovery_frames;
 
 
 // Hurtbox sprites
-hurtbox_spr         = asset_get("ex_guy_hurt_box");
-crouchbox_spr       = asset_get("ex_guy_crouch_box");
+hurtbox_spr         = sprite_get("kraud");
+crouchbox_spr       = sprite_get("kraud");
 air_hurtbox_spr     = -1; // -1 = use hurtbox_spr
 hitstun_hurtbox_spr = -1; // -1 = use hurtbox_spr
 
@@ -137,10 +137,7 @@ init_shader_alts = alt_cur;
 
 // Custom Variables
 nspecial_active = false;
-// Custom Special Charge Variables
 uspecial_charge = 0;
-
-//Custom Variables
 countering = false;
 counter_triggered = false;
 

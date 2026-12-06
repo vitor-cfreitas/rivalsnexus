@@ -3,8 +3,8 @@ var atk = AT_USPECIAL;
 //////// ATTACK SETUP
 
 set_attack_value(atk, AG_CATEGORY, 2);
-set_attack_value(atk, AG_SPRITE, sprite_get("uspecial"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("uspecial_hurt"));
+set_attack_value(atk, AG_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("kraud"));
 
 
 //////// WINDOWS

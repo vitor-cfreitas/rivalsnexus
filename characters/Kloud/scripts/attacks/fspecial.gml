@@ -1,10 +1,10 @@
 var atk = AT_FSPECIAL;
 var num = 1;
 
-set_attack_value(atk, AG_SPRITE, sprite_get("fspecial"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("fspecial_hurt"));
-set_attack_value(atk, AG_AIR_SPRITE, sprite_get("fspecial_air"));
-set_attack_value(atk, AG_HURTBOX_AIR_SPRITE, sprite_get("fspecial_air_hurt"));
+set_attack_value(atk, AG_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_AIR_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_AIR_SPRITE, sprite_get("kraud"));
 set_attack_value(atk, AG_CATEGORY, 2);
 
 //startup

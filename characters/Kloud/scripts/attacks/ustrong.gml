@@ -4,8 +4,8 @@
 var atk = AT_USTRONG;
 var num = 1;
 
-set_attack_value(atk, AG_SPRITE, sprite_get("ustrong"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("ustrong_hurt"));
+set_attack_value(atk, AG_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("kraud"));
 set_attack_value(atk, AG_STRONG_CHARGE_WINDOW, 2);
 
 //startup

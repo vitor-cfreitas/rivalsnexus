@@ -5,3 +5,7 @@ switch (state){
     
     default: break;
 }
+
+sprite_index = sprite_get("kraud")
+image_xscale = 2; 
+image_yscale = 2;

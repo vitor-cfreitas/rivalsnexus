@@ -2,8 +2,8 @@ var atk = AT_UAIR;
 var num = 1;
 
 
-set_attack_value(atk, AG_SPRITE, sprite_get("uair"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("uair_hurt"));
+set_attack_value(atk, AG_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("kraud"));
 set_attack_value(atk, AG_HAS_LANDING_LAG, 1);
 set_attack_value(atk, AG_LANDING_LAG, 7);
 set_attack_value(atk, AG_CATEGORY, 1);

@@ -42,4 +42,4 @@ sprite_change_offset("uspecial", 0, 0);
 sprite_change_offset("dspecial", 0, 0);
 sprite_change_offset("taunt", 0, 0);
 
-sprite_change_offset("plat", 0, 0);
+sprite_change_offset("kraud", 50, 120);

@@ -1,8 +1,8 @@
 var atk = AT_DSPECIAL;
 
 set_attack_value(atk, AG_CATEGORY, 2); // Works on ground and air
-set_attack_value(atk, AG_SPRITE, sprite_get("dspecial"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("dspecial_hurt"));
+set_attack_value(atk, AG_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("kraud"));
 set_attack_value(atk, AG_NUM_WINDOWS, 3);
 
 var i = 1; // Startup

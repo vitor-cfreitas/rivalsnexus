@@ -3,14 +3,10 @@
 var atk = AT_NSPECIAL;
 var num = 1;
 
-set_attack_value(atk, AG_CATEGORY, 2);
-set_attack_value(atk, AG_SPRITE, sprite_get("nspecial"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("nspecial_hurt"));
-
-set_attack_value(atk, AG_SPRITE, sprite_get("nspecial"));
-set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("nspecial_hurt"));
-set_attack_value(atk, AG_AIR_SPRITE, sprite_get("nspecial_air"));
-set_attack_value(atk, AG_HURTBOX_AIR_SPRITE, sprite_get("nspecial_air_hurt"));
+set_attack_value(atk, AG_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_AIR_SPRITE, sprite_get("kraud"));
+set_attack_value(atk, AG_HURTBOX_AIR_SPRITE, sprite_get("kraud"));
 set_attack_value(atk, AG_CATEGORY, 2);
 
 //startup
