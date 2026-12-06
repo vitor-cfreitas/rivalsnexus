@@ -9,7 +9,7 @@ set_attack_value(atk, AG_LANDING_LAG, 6);
 set_attack_value(atk, AG_CATEGORY, 1);
 
 //startup
-set_window_value(atk, num, AG_WINDOW_LENGTH, 10);
+set_window_value(atk, num, AG_WINDOW_LENGTH, 8);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1);
 set_window_value(atk, num, AG_WINDOW_SFX, asset_get("sfx_swipe_medium1"));
 set_window_value(atk, num, AG_WINDOW_HAS_SFX, 1);
