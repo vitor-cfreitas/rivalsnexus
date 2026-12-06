@@ -8,9 +8,11 @@ Modelo base para criação de personagens. Não representa um personagem jogáve
 
 ## Moveset
 
+Pra ele, pensei em ter duas formas, uma com o tridente e a com as garras, que libera quando ele arremessa o tridente - uma forma mais fraca talvez
+
 | Golpe         | Startup | Ativo | Endlag | Dano | Notas     |
 | ------------- | ------- | ----- | ------ | ---- | --------- |
-| Jab           | -       | -     | -      | -    | A definir |
+| Jab           | -       | -     | -      | -    | tridente: cada série é uma espetada sendo a última uma fincada mais potente// cada ataque é uma garrada sendo a última uma barragem de garradas |
 | Forward Tilt  | -       | -     | -      | -    | A definir |
 | Up Tilt       | -       | -     | -      | -    | A definir |
 | Down Tilt     | -       | -     | -      | -    | A definir |
@@ -22,10 +24,10 @@ Modelo base para criação de personagens. Não representa um personagem jogáve
 | Back Air      | -       | -     | -      | -    | A definir |
 | Up Air        | -       | -     | -      | -    | A definir |
 | Down Air      | -       | -     | -      | -    | A definir |
-| Neutral B     | -       | -     | -      | -    | A definir |
+| Neutral B     | -       | -     | -      | -    | Carrega e joga a lança para uma direção que mirar, quanto mais segura, mais longe e rápido ela voa - pode grudar das paredes para movimentação - baeh-lu segura novamente quando ataca o tridente ou aperta o botão do Neutral B. Enquanto ele não puxar a arma, seus ataques serão suas garras |
 | Forward B     | -       | -     | -      | -    | A definir |
 | Up B          | -       | -     | -      | -    | A definir |
-| Down B        | -       | -     | -      | -    | A definir |
+| Down B        | -       | -     | -      | -    | counter naipe joker com arsene, mas sem o refletor de objetos |
 
 ## Mecânicas especiais
 
