@@ -57,14 +57,28 @@ if !hitstop switch attack{
                 set_state(PS_PRATFALL);
             }
         }
-        
         break;
+    case AT_DSPECIAL :
+        move_cooldown[attack] = 600;
+        if (window == 2 && window_timer == 1) {
+            countering = true;
+        }
+        if (counter_triggered) {
+            countering = false;
+            counter_triggered = false;
+        }
+        if (window == 3) {
+            countering = false;
+        }
+        break;    
     break;
     }
 
 if (nspecial_active && window == 2 && window_timer == window_end && !hitstop && attack != AT_NSPECIAL){
     take_damage(player, -1, 2);
-}
+
+    
+
 
 #define set_window
 /// set_window(win, t = 0;)
