@@ -22,7 +22,7 @@ set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 1);
 
 //end
 num++;
-set_window_value(atk, num, AG_WINDOW_LENGTH, 18);
+set_window_value(atk, num, AG_WINDOW_LENGTH, 9);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1);
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 2);
 set_window_value(atk, num, AG_WINDOW_HAS_WHIFFLAG, 1);
