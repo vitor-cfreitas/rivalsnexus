@@ -51,11 +51,11 @@ for (var i = 1; i <= 2; i++) {
     set_hitbox_value(atk, i, HG_WIDTH, 90);
     set_hitbox_value(atk, i, HG_HEIGHT, 90);
     set_hitbox_value(atk, i, HG_DAMAGE, 1);
-    set_hitbox_value(atk, i, HG_ANGLE, 150);
+    set_hitbox_value(atk, i, HG_ANGLE, 135);
     set_hitbox_value(atk, i, HG_ANGLE_FLIPPER, 0);
-    set_hitbox_value(atk, i, HG_BASE_KNOCKBACK, 8);
+    set_hitbox_value(atk, i, HG_BASE_KNOCKBACK, 3);
     set_hitbox_value(atk, i, HG_KNOCKBACK_SCALING, 0);
-    set_hitbox_value(atk, i, HG_BASE_HITPAUSE, 3);
+    set_hitbox_value(atk, i, HG_BASE_HITPAUSE, 8);
     set_hitbox_value(atk, i, HG_HITBOX_GROUP, i); // Unique group per hit
     set_hitbox_value(atk, i, HG_VISUAL_EFFECT, 22);
     set_hitbox_value(atk, i, HG_HIT_SFX, asset_get(i == 1 ? "sfx_absa_jab1" : "sfx_absa_jab2" ));
