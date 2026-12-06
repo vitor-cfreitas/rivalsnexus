@@ -5,7 +5,7 @@ set_attack_value(atk, AG_SPRITE, sprite_get("ftilt")); // Busca o sprite de anim
 set_attack_value(atk, AG_HURTBOX_SPRITE, sprite_get("ftilt_hurt")); // Busca o sprite "ftilt_hurt" e o define como visual da hurtbox durante o ataque.
 
 // Startup: fase inicial do golpe, antes de a hitbox ficar ativa.
-set_window_value(atk, num, AG_WINDOW_LENGTH, 1); // Faz a janela 1 durar 1 frame do jogo.
+set_window_value(atk, num, AG_WINDOW_LENGTH, 7); // Faz a janela 1 durar 1 frame do jogo.
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1); // Configura 1 quadro de animação para esta janela.
 set_window_value(atk, num, AG_WINDOW_SFX, asset_get("")); // Procura o recurso de som com nome vazio e o associa à janela; sem um nome válido, não há som identificado aqui.
 set_window_value(atk, num, AG_WINDOW_HAS_SFX, 1); // Marca que a janela deve usar um efeito sonoro.
@@ -13,13 +13,13 @@ set_window_value(atk, num, AG_WINDOW_SFX_FRAME, 0); // Define o quadro 0 da anim
 
 // Active: fase em que as hitboxes configuradas mais abaixo podem acertar.
 num++; // Avança o índice de 1 para 2 para configurar a segunda janela do ataque.
-set_window_value(atk, num, AG_WINDOW_LENGTH, 1); // Faz a janela 2 durar 1 frame do jogo.
+set_window_value(atk, num, AG_WINDOW_LENGTH, 7); // Faz a janela 2 durar 1 frame do jogo.
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1); // Configura 1 quadro de animação para esta janela.
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 1); // Inicia a animação desta janela no quadro 1.
 
 // End: fase final do golpe, depois da janela ativa.
 num++; // Avança o índice de 2 para 3 para configurar a terceira janela do ataque.
-set_window_value(atk, num, AG_WINDOW_LENGTH, 1); // Faz a janela 3 durar 1 frame do jogo.
+set_window_value(atk, num, AG_WINDOW_LENGTH, 7); // Faz a janela 3 durar 1 frame do jogo.
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAMES, 1); // Configura 1 quadro de animação para esta janela.
 set_window_value(atk, num, AG_WINDOW_ANIM_FRAME_START, 2); // Inicia a animação desta janela no quadro 2.
 set_window_value(atk, num, AG_WINDOW_HAS_WHIFFLAG, 1); // Ativa a penalidade de recuperação quando o golpe não acerta ninguém.

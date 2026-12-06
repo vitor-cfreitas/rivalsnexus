@@ -16,8 +16,19 @@ if !hitstop switch attack{
             hsp = 0;
             can_fast_fall = false;
         }
-        break;
+        break; 
+    case AT_NSPECIAL:
+        if (window == 2){
+            if(nspecial_active)
+                nspecial_active = false;
+            else
+                nspecial_active = true;
+        }  
     break;
+    }
+
+if (nspecial_active && window == 2 && window_timer == window_end && !hitstop && attack != AT_NSPECIAL){
+    take_damage(player, -1, 2);
 }
 
 #define set_window

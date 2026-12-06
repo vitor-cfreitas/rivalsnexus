@@ -134,6 +134,11 @@ set_victory_theme(sound_get("mus_victory")); // sounds\mus_victory.ogg - leave s
 // Setup variables
 alt_cur = get_player_color(player);
 init_shader_alts = alt_cur;
+
+// Custom Variables
+nspecial_active = false;
+
+
 //button = get_synced_var(player) css button template
 /* colormapping template
 hit_shade = 8*!alt_cur;
