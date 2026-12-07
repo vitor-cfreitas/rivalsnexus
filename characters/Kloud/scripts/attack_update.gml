@@ -8,6 +8,34 @@ var window_end = floor(get_window_value(attack, window, AG_WINDOW_LENGTH) * ((ge
 
 
 if !hitstop switch attack{
+    case AT_UTILT:
+        if (window == 2) {
+            var duracao = 6; // Mesmo valor do HG_LIFETIME da hitbox
+            var progresso = clamp(window_timer / max(1, duracao - 1), 0, 1);
+            
+            // Ângulo em graus: 160° (atrás/cima) até 20° (frente/cima)
+            var angulo = 0;
+            if (spr_dir == 1) 
+                angulo = lerp(20, 105, progresso);
+            if (spr_dir == -1) 
+                angulo = lerp(160, 75, progresso);
+            var largura = progresso > 0.5 ? lerp(60, 30, progresso) : lerp(30, 60, progresso);
+            var altura = progresso > 0.5 ? lerp(30, 60, progresso) : lerp(60, 30, progresso)
+            var raio = 45;
+            
+            var pivo_x = 0;
+            var pivo_y = -32;
+            
+            with (pHitBox) {
+                if (player_id == other.id && attack == AT_UTILT && hbox_num == 1) {
+                    x_pos = pivo_x + lengthdir_x(raio, angulo);
+                    y_pos = pivo_y + lengthdir_y(raio, angulo);
+                    image_xscale = largura/200;
+                    image_yscale = altura/200;
+                }
+            }
+        }
+    break;
     case AT_FSPECIAL:
         move_cooldown[AT_FSPECIAL] = 60;
         if ((state == PS_ATTACK_AIR) && free)
