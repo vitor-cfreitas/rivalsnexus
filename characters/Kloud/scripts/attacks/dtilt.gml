@@ -37,8 +37,7 @@ set_hitbox_value(atk, num, HG_WIDTH, 80); // Define a largura da hitbox como 56 
 set_hitbox_value(atk, num, HG_HEIGHT, 20); // Define a altura da hitbox como 50 unidades.
 set_hitbox_value(atk, num, HG_PRIORITY, 5); // Define a prioridade 5 para resolver interações com outras hitboxes.
 set_hitbox_value(atk, num, HG_DAMAGE, 6); // Configura esta hitbox para causar 4 pontos de dano.
-set_hitbox_value(atk, num, HG_ANGLE, 90); // Usa o ângulo especial 361, cujo resultado é interpretado pelo jogo segundo suas regras de lançamento.
-set_hitbox_value(atk, num, HG_ANGLE_FLIPPER, 7); 
+set_hitbox_value(atk, num, HG_ANGLE, 100); // Usa o ângulo especial 361, cujo resultado é interpretado pelo jogo segundo suas regras de lançamento.
 set_hitbox_value(atk, num, HG_BASE_KNOCKBACK, 6); // Define 5 como valor base do impulso que lança o oponente.
 set_hitbox_value(atk, num, HG_KNOCKBACK_SCALING, .2); // Define 0,5 como fator de escala do impulso conforme as regras do jogo.
 set_hitbox_value(atk, num, HG_BASE_HITPAUSE, 3); // Define a pausa base de acerto em 6 frames.
